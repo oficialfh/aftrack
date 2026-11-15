@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Landing page sections live as separate components in `src/components/landing/`, composed by `src/routes/index.tsx` — keeps each section editable in isolation.
+- Official contact channels live only in `src/lib/contact.ts` — one place to update phone/e-mail across the site.
+- Logo files are transparent cut-outs of the uploaded logo served as CDN assets (`src/assets/*.asset.json`) — never redraw the logo.
